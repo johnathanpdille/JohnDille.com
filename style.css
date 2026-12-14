@@ -20,8 +20,10 @@
 }
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; }
+html, body { width: 100%; }
 body {
   margin: 0;
+  overflow-x: hidden;
   background: var(--paper);
   color: var(--ink);
   font-family: "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
@@ -116,7 +118,7 @@ nav a[aria-current="page"] { text-decoration: underline; text-decoration-color: 
 
 /* Slim header on inner pages */
 .pagehead { background: #1b2430; }
-.pagehead .wrap { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 0.75rem 2rem; padding-top: 1rem; padding-bottom: 1rem; }
+.pagehead .wrap { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 0.75rem 2rem; max-width: none; width: 100%; padding: 1rem 1.5rem; }
 .pagehead .home-link { font-family: "Barlow Condensed", "Arial Narrow", Impact, sans-serif; font-weight: 700; font-size: 1.6rem; color: #fff; text-decoration: none; }
 .pagehead nav { display: flex; gap: 1.5rem; flex-wrap: wrap; }
 .page-title { padding: 2.5rem 0 0; }
@@ -247,3 +249,12 @@ a.project:hover h3 { color: var(--accent); }
   .entry-exp .when { order: 2; text-align: left; white-space: normal; }
   .entry-exp > div:not(.when):not(.entry-photo) { order: 3; }
 }
+
+/* Centered section and page titles */
+section > h2 { text-align: center; }
+.page-title { text-align: center; }
+.page-title p { margin-left: auto; margin-right: auto; }
+section > .more { display: table; margin-left: auto; margin-right: auto; }
+footer .wrap { text-align: center; }
+footer ul { justify-content: center; }
+footer p { margin-left: auto; margin-right: auto; }
